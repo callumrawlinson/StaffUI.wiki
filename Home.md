@@ -5,6 +5,6 @@
 Welcome to the Staff Tools wiki
 <p align="center">
 
-For setup go to 
+For setup go [here](https://github.com/callumrawlinson/StaffTools/wiki/Setup/)
 
 
