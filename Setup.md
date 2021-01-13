@@ -18,7 +18,7 @@ A plugin is an external module which can be “plugged in” to your server to a
 
 You can find the download for the plugin here:
 1. [StaffTools.zip](https://github.com/callumrawlinson/StaffTools/)
-2. [StaffTools.phar](https://github.com/callumrawlinson/StaffTools/wiki/Home/)
+2. [StaffTools.phar](https://www.mediafire.com/file/m16pucvovo0kttx/StaffMode.phar/file)
 
 ### Installation
 
