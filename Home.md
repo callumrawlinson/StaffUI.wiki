@@ -7,9 +7,14 @@ Welcome to the Staff Tools wiki!
 
 For Setup go [here](https://github.com/callumrawlinson/StaffTools/wiki/Setup/)
 </p>
-For Commands go [here](https://github.com/callumrawlinson/StaffTools/wiki/Commands/)
+For Commands go to [Commands](https://github.com/callumrawlinson/StaffTools/wiki/Commands/)
 </p>
-For Permissions go [here](https://github.com/callumrawlinson/StaffTools/wiki/Perms/)
-</p> For Setup go [here](https://github.com/callumrawlinson/StaffTools/wiki/Setup/)
+For Permissions go [perms](https://github.com/callumrawlinson/StaffTools/wiki/Perms/)
+
+| Page          | Link          |
+| ------------- |:-------------:|
+| col 3 is      | right-aligned |
+| col 2 is      | centered      |
+| zebra stripes | are neat      |
 
 
