@@ -5,5 +5,5 @@
 Welcome to the Staff Tools wiki!
 <p align="center">  
 
-[Home](https://github.com/callumrawlinson/StaffTools/wiki/Home/)
-[Commands](https://github.com/callumrawlinson/StaffTools/wiki/Commands/)
+1. [Home](https://github.com/callumrawlinson/StaffTools/wiki/Home/)
+2. [Commands](https://github.com/callumrawlinson/StaffTools/wiki/Commands/)
