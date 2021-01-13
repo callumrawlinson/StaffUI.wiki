@@ -10,5 +10,6 @@ For Setup go [here](https://github.com/callumrawlinson/StaffTools/wiki/Setup/)
 For Commands go [here](https://github.com/callumrawlinson/StaffTools/wiki/Commands/)
 </p>
 For Permissions go [here](https://github.com/callumrawlinson/StaffTools/wiki/Perms/)
+</p> For Setup go [here](https://github.com/callumrawlinson/StaffTools/wiki/Setup/)
 
 
