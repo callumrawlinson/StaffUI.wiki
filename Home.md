@@ -6,7 +6,9 @@ Welcome to the Staff Tools wiki!
 <p align="center">
 
 For Setup go [here](https://github.com/callumrawlinson/StaffTools/wiki/Setup/)
+</p>
 For Commands go [here](https://github.com/callumrawlinson/StaffTools/wiki/Commands/)
+</p>
 For Permissions go [here](https://github.com/callumrawlinson/StaffTools/wiki/Perms/)
 
 
