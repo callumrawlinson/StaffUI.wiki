@@ -7,3 +7,17 @@ Welcome to the Setup page!
 3. [Commands](https://github.com/callumrawlinson/StaffTools/wiki/Commands/)
 4. [Perms](https://github.com/callumrawlinson/StaffTools/wiki/Perms/)
 
+PocketMine-MP can be extended and customized with plugins.
+
+A plugin is an external module which can be “plugged in” to your server to add custom features, change default behaviours and more.
+
+Downloading plugins
+You can find the download for:
+1. [StaffTools.zip](https://github.com/callumrawlinson/StaffTools/)
+2. [StaffTools.phar](https://github.com/callumrawlinson/StaffTools/wiki/Home/)
+
+
+Installing/updating a plugin
+Plugins are usually distributed plugins as phar files. These files can be easily loaded by placing them in your plugins folder in the server data folder.
+
+Be sure to delete old versions of the plugin, and restart the server to see changes.
