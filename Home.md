@@ -17,4 +17,4 @@ For Permissions go [perms](https://github.com/callumrawlinson/StaffTools/wiki/Pe
 | col 2 is      | centered      |
 | zebra stripes | are neat      |
 
-
+[GitHub](http://github.com)
